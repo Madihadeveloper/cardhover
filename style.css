@@ -1,0 +1,83 @@
+ *{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family: Arial, sans-serif;
+}
+
+body{
+    height:100vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    background:#9ff5e1;   /* mint background */
+    perspective:1000px;
+}
+
+.card{
+    width:260px;
+    height:340px;
+    background:#fff;
+    border-radius:12px;
+    box-shadow:0 20px 40px rgba(0,0,0,0.2);
+    transform-style:preserve-3d;
+    transition:transform 0.4s ease;
+}
+
+.content{
+    height:100%;
+    display:flex;
+    flex-direction:column;
+    justify-content:center;
+    align-items:center;
+    transform-style:preserve-3d;
+}
+
+.user{
+    width:80px;
+    height:80px;
+    background:#2ee6b8;
+    border-radius:50%;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    color:#fff;
+    font-size:32px;
+    margin-bottom:15px;
+    transform:translateZ(50px);
+}
+
+header{
+    font-size:20px;
+    font-weight:bold;
+    color:#222;
+    transform:translateZ(40px);
+}
+
+.follow{
+    margin:8px 0 18px;
+    color:#666;
+    font-size:14px;
+    transform:translateZ(30px);
+}
+
+.icon a{
+    width:35px;
+    height:35px;
+    background:#2ee6b8;
+    border-radius:50%;
+    display:inline-flex;
+    justify-content:center;
+    align-items:center;
+    color:white;
+    margin:0 5px;
+    text-decoration:none;
+    font-size:14px;
+    transition:background 0.3s;
+    transform:translateZ(20px);
+}
+
+.icon a:hover{
+    background:#1bcaa0;
+}
+ 
